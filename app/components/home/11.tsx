@@ -1,0 +1,18 @@
+export default function ProJectsEleven({ title }: { title: "" }) {
+  return (
+    <div className="flex flex-col" data-aos="fade-right" data-aos-duration="1000">
+        <div>
+        <svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19.35 6.04C18.67 2.59 15.64 0 12 0C9.11 0 6.6 1.64 5.35 4.04C2.34 4.36 0 6.91 0 10C0 13.31 2.69 16 6 16H19C21.76 16 24 13.76 24 11C24 8.36 21.95 6.22 19.35 6.04Z" fill="white"/>
+        </svg>
+        </div>
+        <div className="font-bold text-3xl pt-3 pb-6">
+        {title}
+        </div>
+        <div className="font-normal text-2xl ">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </div>
+    </div>
+  );
+}
+
